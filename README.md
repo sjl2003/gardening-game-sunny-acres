@@ -1,5 +1,9 @@
 # Sunny Acres — Make the best gardening game
 
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/sjl2003/gardening-game-sunny-acres/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/sjl2003/gardening-game-sunny-acres/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+
 An original gardening game built in a **fresh post-opening session** for the
 make.fun bounty ["Make the best gardening game"](https://make.fun/bounty/best-gardening-game-20261201-2200)
 (opened 2026-12-02 06:00 CST, closes 2026-12-03 06:00 CST, $100 / 50 places).
