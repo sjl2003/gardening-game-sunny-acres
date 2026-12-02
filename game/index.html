@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunny Acres — A Gardening Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🌻 <b>Sunny Acres</b> <span class="sub">a gardening game</span></div>
+    <div class="hud"><span class="hud-label">SCORE</span><span id="score" class="hud-big">0</span></div>
+    <div class="hud"><span class="hud-label">COINS</span><span id="coins" class="hud-big">🪙 30</span></div>
+    <div class="hud"><span class="hud-label">GARDEN ❤</span><span id="hearts" class="hud-big">❤❤❤</span></div>
+    <div class="hud"><span class="hud-label">DAY</span><span id="dayLabel" class="hud-big">Day 1 / 28</span></div>
+    <div class="hud"><span class="hud-label">SEASON</span><span id="seasonLabel" class="hud-big">🌸 Spring 1/4</span></div>
+    <div class="hud"><span class="hud-label">WEATHER</span><span id="weatherLabel" class="hud-big">☀️ Sunny</span></div>
+    <button id="muteBtn" class="mini-btn">🔊 Sound</button>
+    <button id="helpBtn" class="mini-btn">❓ How to play</button>
+  </header>
+
+  <main id="middle">
+    <aside id="left">
+      <section class="panel">
+        <h2>🧰 In hand: <span id="inHand">💧 Watering Can</span></h2>
+        <div class="tools">
+          <button id="tool-water" class="tool selected">💧<span>Water</span><span class="k">W</span></button>
+          <button id="tool-hoe" class="tool">⛏️<span>Hoe</span><span class="k">X</span></button>
+          <button id="tool-hand" class="tool">✋<span>Harvest</span><span class="k">H</span></button>
+        </div>
+        <p class="hint">Click a garden bed with the tool in hand. Keys 1–6 pick seeds, Space ends the day.</p>
+      </section>
+      <section class="panel">
+        <h2>🌱 Seed &amp; Harvest Inventory</h2>
+        <div id="seedShop"></div>
+        <p class="hint">Click a seed to hold it, click <b>+ Buy</b> to buy one. Ripe crops sell themselves when you harvest them.</p>
+      </section>
+      <button id="endDayBtn" class="big-btn">🌙 End Day <span class="k">Space</span></button>
+    </aside>
+
+    <section id="stage">
+      <div id="canvasWrap">
+        <canvas id="garden" width="900" height="560"></canvas>
+        <div id="titleScreen" class="overlay">
+          <h1>🌻 Sunny Acres 🌻</h1>
+          <p class="tagline">Till the soil. Plant the seeds.<br>Water every day. Harvest the rainbow.</p>
+          <p class="rules">28 days · 4 seasons · 6 crops · weeds, aphids &amp; rain —<br>grow the happiest garden you can!</p>
+          <button id="startBtn" class="big-btn">▶ Start Gardening</button>
+          <p class="keys">Mouse to play · 1–6 seeds · W water · X hoe · H harvest · Space end day</p>
+        </div>
+        <div id="overScreen" class="overlay hidden">
+          <h1 id="overTitle">🌻 Season Complete!</h1>
+          <p id="overReason" class="tagline"></p>
+          <div class="final"><span>FINAL SCORE</span><b id="finalScore">0</b></div>
+          <p id="finalStats" class="rules"></p>
+          <button id="againBtn" class="big-btn">↻ Play Again</button>
+        </div>
+      </div>
+      <div id="msg">Welcome to Sunny Acres!</div>
+    </section>
+
+    <aside id="right">
+      <section class="panel">
+        <h2>📅 Season Calendar</h2>
+        <div id="calendar"></div>
+        <div class="legend">
+          <span><i class="sw s0"></i>Spring</span>
+          <span><i class="sw s1"></i>Summer</span>
+          <span><i class="sw s2"></i>Autumn</span>
+          <span><i class="sw s3"></i>Winter</span>
+        </div>
+        <p id="forecast" class="hint"></p>
+        <p id="goalLine" class="hint"></p>
+      </section>
+      <section class="panel">
+        <h2>🌦️ Weather wisdom</h2>
+        <p class="hint">☀️ Sunny — crops drink fast, water often.<br>
+        🌧️ Rainy — every bed is watered for free!<br>
+        ⛅ Cloudy — a gentle day, soil stays damp.<br><br>
+        🥀 A crop left thirsty for 2 days wilts and costs 1 ❤.<br>
+        🌿 Weeds steal growth — hoe them out.<br>
+        🐛 Aphids sit on ripe crops — click them away.</p>
+      </section>
+    </aside>
+  </main>
+
+  <footer>Sunny Acres — an original game. No network, no accounts, just you and the soil. · Built for the make.fun gardening-game bounty.</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
